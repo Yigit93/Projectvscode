@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Oyun Pazarı - Kayıt Ol</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <div>
+                <a href="mainpage.html" class="marka-alani">
+                    <img src="logo.png" alt="Oyun Pazarı Logo">
+                    <h1>Oyun Pazarı</h1>
+                </a>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="mainpage.html">Ana Sayfa</a></li>
+                    <li><a href="pazaryeri.html">Pazar Yeri</a></li>
+                </ul>
+            </nav>
+
+            <div class="arama-kutusu">
+                <form action="#" method="get">
+                    <input type="search" placeholder="Oyun, item veya kategori ara..." required>
+                    <button type="submit">Ara</button>
+                </form>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="giris.html">Giriş Yap</a></li>
+                    <li><a href="kayit.html">Kayıt Ol</a></li>
+                    <li><a href="profil.html" class="profil-alani">
+                        <img src="profil.png" alt="Profil">
+                        <span>Profilim</span>
+                    </a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="giris-sayfasi">
+            <div class="giris-kutusu">
+                <div class="giris-baslik">
+                    <h2>Kayıt Ol</h2>
+                    <p>Oyun Pazarı'na katılarak oyun dünyasının sunduğu avantajlardan yararlanın!</p>
+                </div>
+
+                <form class="giris-formu" action="#" method="post">
+                    <div class="form-elemani">
+                        <label for="kullanici-adi">Kullanıcı Adı</label>
+                        <input type="text" id="kullanici-adi" placeholder="Kullanıcı adınızı giriniz..." required>
+                    </div>
+
+                    <div class="form-elemani">
+                        <label for="email">E-posta Adresi</label>
+                        <input type="email" id="email" placeholder="E-posta adresinizi giriniz..." required>
+                    </div>
+
+                    <div class="form-elemani">
+                        <label for="sifre">Şifre</label>
+                        <input type="password" id="sifre" placeholder="Şifrenizi giriniz..." required>
+                    </div>
+
+                    <div class="form-elemani">
+                        <label for="sifre-tekrar">Şifre (Tekrar)</label>
+                        <input type="password" id="sifre-tekrar" placeholder="Şifrenizi tekrar giriniz..." required>
+                    </div>
+
+                    <div class="form-secenekleri">
+                        <label class="ozel-checkbox">
+                            <input type="checkbox" rquired>
+                            <a href="#" style="color: #ffaa00; text-decoration: underline;">Kullanıcı Sözleşmesi</a>'ni okudum ve kabul ediyorum.'
+                        </label>
+                    </div>
+
+                    <button type="submit" class="giris-buton">Kayıt Ol</button>
+                </form>
+
+                <div class="kayit-ol">
+                    Zaten bir hesabınız var mı? <a href="giris.html" style="color: #ffaa00; text-decoration: underline;">Giriş Yap</a>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div>
+                <h3>Müşteri Hizmetleri</h3>
+                <ul>
+                    <li><a href="#">Sıkça Sorulan Sorular (SSS)</a></li>
+                    <li><a href="#">Güvenli Ticaret Rehberi</a></li>
+                    <li><a href="#">Destek Talebi Oluştur</a></li>
+                    <li><a href="#">İletişim</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Yasal</h3>
+                <ul>
+                    <li><a href="#">Kullanım Şartları</a></li>
+                    <li><a href="#">Gizlilik Politikası</a></li>
+                    <li><a href="#">Çerez Politikası</a></li>
+                </ul>
+            </div>
+
+            <div class="sosyal-medya-seridi">
+                <a href="#" target="blank"><img src="telegram.png" alt="Telegram" width="32"></a>
+                <a href="#" target="blank"><img src="instagram.png" alt="Instagram" width="32"></a>
+                <a href="#" target="blank"><img src="facebook.png" alt="Facebook" width="32"></a>
+                <a href="#" target="blank"><img src="youtube.png" alt="YouTube" width="32"></a>
+                <a href="#" target="blank"><img src="discord.png" alt="Discord" width="32"></a>
+            </div>
+
+            <hr>
+            <p>&copy; 2026 Oyun Pazarı. Tüm hakları saklıdır.</p>
+            <script src="javascript.js"></script>
+        </footer>
+    </body>
+</html>

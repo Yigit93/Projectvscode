@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+    <head>
+
+        <meta charset="UTF-8">
+        <title>Oyun Pazarı - Ana Sayfa</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+
+    <body>
+
+        <header>
+            <div>
+                <a href="mainpage.html" class="marka-alani">
+                    <img src="logo.png" alt="Oyun Pazarı Logo">
+                    <h1>Oyun Pazarı</h1>
+                </a>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="mainpage.html">Ana Sayfa</a></li>
+                    <li><a href="pazaryeri.html">Pazar Yeri</a></li>
+                </ul>
+            </nav>
+
+            <div class="arama-kutusu">
+                <form action="#" method="get">
+                    <input type="search" placeholder="Oyun, item veya kategori ara..." required>
+                    <button type="submit">Ara</button>
+                </form>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="giris.html">Giriş Yap</a></li>
+                    <li><a href="kayit.html">Kayıt Ol</a></li>
+                    <li><a href="profil.html" class="profil-alani">
+                        <img src="profil.png" alt="Profil">
+                        <span>Profilim</span>
+                    </a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="karsilama">
+                <h2>Oyun Dünyasının En Geniş Pazarı</h2>
+                <p><b>Güvenli alışverişin adresi olan Oyun Pazarı'nda, oyun içi eşyalar, hesaplar ve daha fazlasını bulabilirsiniz. Hemen şimdi Oyun Pazarı'na katılın ve oyun dünyasının keyfini çıkarın!</b></p>
+                <a href="pazaryeri.html" class="karsilama-buton">Pazarı Ziyaret Et</a>
+            </section>
+        </main>
+
+        <section class="populer-oyunlar">
+            <h2 class="po-baslik">
+                <img src="populer-oyunlar.png" alt="Popüler Oyunlar">
+                Popüler Oyunlar
+            </h2>
+
+            <div class="oyun-vitrini">
+                <a href="pazaryeri.html?data-category=cs2" class="oyun-karti" >
+                    <img src="cs2.jpeg" alt="Counter-Strike 2">
+                    <div class="oyun-baslik">Counter-Strike 2</div>
+                </a>
+
+                <a href="pazaryeri.html?data-category=valorant" class="oyun-karti">
+                    <img src="valo.jpg" alt="Valorant">
+                    <div class="oyun-baslik">Valorant</div>
+                </a>
+
+                <a href="pazaryeri.html?data-category=knight" class="oyun-karti">
+                    <img src="ko.jpeg" alt="Knight Online">
+                    <div class="oyun-baslik">Knight Online</div>
+                </a>
+            </div>
+        </section>
+
+        <section class="one-cikan-itemler">
+            <h2 class="po-baslik">
+                <img src="oc-itemler.png" alt="Öne Çıkan İtemler">
+                Öne Çıkan İtemler
+            </h2>
+
+            <div class="item-kartlari">
+                <article class="item-karti">
+                    <img src="kf.png" alt="CS2 - Karambit Fade" width="150">
+                    <h3>CS2 - Karambit Fade</h3>
+                    <p><strong>₺2.499,99</strong></p>
+                    <button>İncele</button>
+                </article>
+
+                <article class="item-karti">
+                    <img src="av.jpg" alt="Valorant - Asil Vandal" width="150">
+                    <h3>Valorant - Asil Vandal</h3>
+                    <p><strong>₺1.199,99</strong></p>
+                    <button>İncele</button>
+                </article>
+
+                <article class="item-karti" id="raptor">
+                    <img src="r9.jpg" alt="Knight Online - Raptor (+9)" width="150">
+                    <h3>Knight Online - Raptor (+9)</h3>
+                    <p><strong>₺14.999,99</strong></p>
+                    <button>İncele</button>
+                </article>
+
+                <article class="item-karti">
+                    <img src="dl.jpg" alt="CS2 - AWP Dragon Lore" width="150">
+                    <h3>CS2 - AWP Dragon Lore</h3>
+                    <p><strong>₺119.999,99</strong></p>
+                    <button>İncele</button>
+                </article>
+
+                <article class="item-karti">
+                    <img src="yb.jpg" alt="Valorant - Yağmacı Bıçak" width="150">
+                    <h3>Valorant - Yağmacı Bıçak</h3>
+                    <p><strong>₺1.499,99</strong></p>
+                    <button>İncele</button>
+                </article>
+
+                <article class="item-karti" id="iron-necklace">
+                    <img src="in.jpg" alt="Knight Online - Iron Necklace (0)" width="150">
+                    <h3>Knight Online - Iron Necklace</h3>
+                    <p><strong>₺8.499,99</strong></p>
+                    <button>İncele</button>
+                </article>
+            </div>
+        </section>
+
+        <footer>
+            <div>
+                <h3>Müşteri Hizmetleri</h3>
+                <ul>
+                    <li><a href="#">Sıkça Sorulan Sorular (SSS)</a></li>
+                    <li><a href="#">Güvenli Ticaret Rehberi</a></li>
+                    <li><a href="#">Destek Talebi Oluştur</a></li>
+                    <li><a href="#">İletişim</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Yasal</h3>
+                <ul>
+                    <li><a href="#">Kullanım Şartları</a></li>
+                    <li><a href="#">Gizlilik Politikası</a></li>
+                    <li><a href="#">Çerez Politikası</a></li>
+                </ul>
+            </div>
+
+            <div class="sosyal-medya-seridi">
+                <a href="#" target="blank"><img src="telegram.png" alt="Telegram" width="32"></a>
+                <a href="#" target="blank"><img src="instagram.png" alt="Instagram" width="32"></a>
+                <a href="#" target="blank"><img src="facebook.png" alt="Facebook" width="32"></a>
+                <a href="#" target="blank"><img src="youtube.png" alt="YouTube" width="32"></a>
+                <a href="#" target="blank"><img src="discord.png" alt="Discord" width="32"></a>
+            </div>
+
+            <hr>
+            <p>&copy; 2026 Oyun Pazarı. Tüm hakları saklıdır.</p>
+            <script src="javascript.js"></script>
+        </footer>
+    </body>
+
+</html>
