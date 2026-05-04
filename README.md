@@ -39,6 +39,7 @@ Alperen Eken                                 B241202026
 Ensar Kaya                                   B241202020
 
 📋 Task Distribution
+
 Ensar Kaya:
 Home page design
 UI/UX improvements
@@ -54,10 +55,12 @@ General layout and testing
 🌐 Website Overview
 
 🏠 Home Page
+
 Displays popular games
 Users can click on a game to navigate to the marketplace
 
 🛒 Marketplace
+
 Products are displayed in card format
 Users can:
 Filter by category
@@ -65,13 +68,16 @@ Filter by price range
 Includes a dynamic filtering system
 
 👤 Profile Page
+
 User information
 Order history and settings (design stage)
 
 🔐 Login / Register
+
 User login and registration interface (frontend only)
 
 ⚠️ Limitations
+
 No backend system (no database)
 No real payment integration
 User authentication is not functional
