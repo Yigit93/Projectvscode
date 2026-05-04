@@ -70,6 +70,7 @@ Includes a dynamic filtering system
 👤 Profile Page
 
 User information
+
 Order history and settings (design stage)
 
 🔐 Login / Register
@@ -79,9 +80,13 @@ User login and registration interface (frontend only)
 ⚠️ Limitations
 
 No backend system (no database)
+
 No real payment integration
+
 User authentication is not functional
+
 Product detail page is not fully developed
+
 
 🚀 Conclusion
 
